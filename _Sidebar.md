@@ -3,6 +3,7 @@
 - [**Installation**](Installation)
 - [**Configuration**](Configuration)
 - [**Contributing**](Contributing)
+- [**License**](License)
 
 ### Using RoadRunner
 * [**Environment Configuration**](Enviroment-Configuration)
