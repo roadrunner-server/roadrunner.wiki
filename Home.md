@@ -13,7 +13,7 @@ Table of Contents
    * [RPC Integration](RPC-Integration)
    * [Server Commands](Server-Commands)
    * [IDE integration](IDE-Integration)
-   * [Debug and Error Handling](Debug-And-Error-Handling)
+   * [Error Handling](Debug-And-Error-Handling)
    * [Production Usage](Production-Usage)
 * Server Customization
    * [Building Server](Building-Server)
