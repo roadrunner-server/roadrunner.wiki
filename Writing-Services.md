@@ -6,7 +6,7 @@ To define your service create a struct with public `Init` method with return val
 type Service struct{
 }
 
-func (s *Service) Init (ok bool, err error)(
+func (s *Service) Init() (ok bool, err error)(
    return true, nil
 )
 ```
