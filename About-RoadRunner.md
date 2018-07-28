@@ -11,6 +11,7 @@ RoadRunner is an open source (MIT licensed), high-performance PHP application se
 
 Features:
 --------
+- production ready
 - PSR-7 HTTP server (file uploads, error handling, static files, hot reload, middlewares, event listeners)
 - extendable service model (plus PHP compatible RPC server)
 - flexible ENV configuration
