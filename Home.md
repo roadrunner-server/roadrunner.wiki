@@ -17,7 +17,6 @@ Table of Contents
    * [Production Usage](Production-Usage)
 * Server Customization
    * [Building Server](Building-Server)
-   * [Managing Dependencies](Managing-Dependencies)
    * [Writing Services](Writing-Services)
    * [HTTP Middlewares](Middlewares)
 * As Library
