@@ -7,8 +7,8 @@
 ### Using RoadRunner
 * [**Environment Configuration**](Enviroment-Configuration)
 * [**PHP Workers**](PHP-Workers)
-* [**RPC Integration**](RPC-Integration)
 * [**Server Commands**](Server-Commands)
+* [**RPC Integration**](RPC-Integration)
 * [**IDE integration**](IDE-Integration)
 * [**Error Handling**](Debug-And-Error-Handling)
 * [**Production Usage**](Production-Usage)
