@@ -1,8 +1,8 @@
 ## Introduction
 
-- [**About RoadRunner**](wiki/about-roadrunner)
-- [**Installation**](wiki/installation)
-- [**Configuration**](wiki/configuration)
+- [**About RoadRunner**](wiki/About-RoadRunner)
+- [**Installation**](wiki/Installation)
+- [**Configuration**](wiki/Configuration)
 
 ## Using RoadRunner
 
