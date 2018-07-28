@@ -22,4 +22,3 @@
 ### As Library
 - [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
-- [**Relays and Sockets**](Relays-And-Sockets)
