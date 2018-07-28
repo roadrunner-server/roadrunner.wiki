@@ -7,7 +7,7 @@
 * [**Environment Configuration**](Enviroment-Configuration)
 * [**PHP Workers**](PHP-Workers)
 * [**Server Commands**](Server-Commands)
-* [**Hot Reload and IDE integration**](Hot-Reload-And-IDE-Integration)
+* [**IDE integration**](IDE-Integration)
 * [**Debug and Error Handling**](Debug-And-Error-Handling)
 
 ### Server Customization
