@@ -2,6 +2,7 @@
 - [**About RoadRunner**](About-RoadRunner)
 - [**Installation**](Installation)
 - [**Configuration**](Configuration)
+- [**Contributing**](Contributing)
 
 ### Using RoadRunner
 * [**Environment Configuration**](Enviroment-Configuration)
