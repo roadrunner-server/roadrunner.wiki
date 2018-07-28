@@ -1,1 +1,0 @@
-- [Standalone Usage](wiki/standalone-usage)
