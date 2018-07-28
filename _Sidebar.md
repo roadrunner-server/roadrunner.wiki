@@ -11,6 +11,7 @@
 * [**Server Commands**](Server-Commands)
 * [**IDE integration**](IDE-Integration)
 * [**Debug and Error Handling**](Debug-And-Error-Handling)
+- [**Production Usage**](Production-Usage)
 
 ### Server Customization
 * [**Building Server**](Building-Server)
@@ -18,7 +19,6 @@
 * [**Writing Services**](Writing-Services)
 
 ### Additional Notes
-- [**Production Usage**](Production-Usage)
 - [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
 - [**Relays and Sockets**](Relays-And-Sockets)
