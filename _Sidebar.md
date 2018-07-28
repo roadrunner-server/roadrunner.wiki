@@ -11,7 +11,7 @@
 * [**Server Commands**](Server-Commands)
 * [**IDE integration**](IDE-Integration)
 * [**Error Handling**](Debug-And-Error-Handling)
-- [**Production Usage**](Production-Usage)
+* [**Production Usage**](Production-Usage)
 
 ### Server Customization
 * [**Building Server**](Building-Server)
