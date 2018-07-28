@@ -15,7 +15,6 @@
 
 ### Server Customization
 * [**Building Server**](Building-Server)
-* [**Managing Dependencies**](Managing-Dependencies)
 * [**Writing Services**](Writing-Services)
 * [**HTTP Middlewares**](Middlewares)
 
