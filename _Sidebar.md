@@ -8,6 +8,11 @@
 * [**PHP Workers**](PHP-Workers)
 * [**Debug and Error Handling**](Debug-And-Error-Handling)
 
+## Server Customization
+* [**Managing Dependencies**](Managing-Dependencies)
+* [**Writing Services**](Writing-Services)
+
 ## Additional Notes
 - [**Running on Production**](Running-On-Production)
+- [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
