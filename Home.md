@@ -19,6 +19,7 @@ Table of Contents
    * [Building Server](Building-Server)
    * [Managing Dependencies](Managing-Dependencies)
    * [Writing Services](Writing-Services)
+   * [HTTP Middlewares](Middlewares)
 * As Library
    * [Event Listeners](Event-Listeners)
    * [Standalone Usage](Standalone-usage)
