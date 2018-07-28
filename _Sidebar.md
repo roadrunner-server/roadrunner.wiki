@@ -13,6 +13,7 @@
 * [**Debug and Error Handling**](Debug-And-Error-Handling)
 
 ### Server Customization
+* [**Building Server**](Building-Server)
 * [**Managing Dependencies**](Managing-Dependencies)
 * [**Writing Services**](Writing-Services)
 
