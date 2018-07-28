@@ -16,3 +16,5 @@ To test:
 ```
 $ make test
 ```
+
+> You can load dependencies using `vgo` or by simply running `go get ./...`.
