@@ -6,6 +6,7 @@
 ### Using RoadRunner
 * [**Environment Configuration**](Enviroment-Configuration)
 * [**PHP Workers**](PHP-Workers)
+* [**Server Commands**](Server-Commands)
 * [**Debug and Error Handling**](Debug-And-Error-Handling)
 
 ### Server Customization
@@ -16,3 +17,4 @@
 - [**Running on Production**](Running-On-Production)
 - [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
+- [**Relays and Sockets**](Relays-And-Sockets)
