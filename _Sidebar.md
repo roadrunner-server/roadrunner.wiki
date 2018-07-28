@@ -18,7 +18,7 @@
 * [**Managing Dependencies**](Managing-Dependencies)
 * [**Writing Services**](Writing-Services)
 
-### Additional Notes
+### As Library
 - [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
 - [**Relays and Sockets**](Relays-And-Sockets)
