@@ -10,10 +10,7 @@ env:
 Internally, RoadRunner services receive configuration using env.Provider interface dependency. This allows you to create your own method to deliver env variables to workers:
 
 ```golang
-// Provider aggregates list of environment variables. This interface can be used in custom implementation to drive
-// values from external sources.
 type Provider interface {
-	// GetEnv must return list of env variables.
 	GetEnv() (map[string]string, error)
 }
 ```
