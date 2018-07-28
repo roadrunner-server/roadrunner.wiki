@@ -25,7 +25,7 @@ import (
 func main() {
 	rr.Logger.Formatter = &logrus.TextFormatter{ForceColors: true}
 
-	rr.Container.Register(env.ID, env.NewService(map[string]string{"rr": rr.Version}))
+	rr.Container.Register(env.ID, env.NewService(map[string]string{"rr": "custom-build"}))
 
 	rr.Container.Register(rpc.ID, &rpc.Service{})
 	rr.Container.Register(http.ID, &http.Service{})
@@ -37,3 +37,11 @@ func main() {
 ```
 
 You can now start your server without building `go run main.go serve -v -d`.
+
+Use `rr.Container.Register` to add more services:
+
+```golang
+rr.Container.Register(custom.ID, &custom.Service{})
+```
+
+> See how to create [middlewares](Middlewares) in order to intercept HTTP flow.
