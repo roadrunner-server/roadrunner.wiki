@@ -61,4 +61,4 @@ func myListener(event int, ctx interface{}) {
 }
 ```
 
-You can find a list of available events [here](https://packagist.org/packages/spiral/roadrunner).
+You can find a list of available events [here](https://godoc.org/github.com/spiral/roadrunner).
