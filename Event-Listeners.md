@@ -31,31 +31,31 @@ func myListener(event int, ctx interface{}) {
 	switch event {
 	case rrhttp.EventResponse:
 		e := ctx.(*rrhttp.ResponseEvent)
-		logrus.Info(utils.Sprintf(
-			"<cyan+h>%s</reset> %s <white+hb>%s</reset> %s",
+		logrus.Info(
+                       "%s %v %s %s",
 			e.Request.RemoteAddr,
-			statusColor(e.Response.Status),
+			e.Response.Status,
 			e.Request.Method,
 			e.Request.URI,
-		))
+		)
 	case rrhttp.EventError:
 		e := ctx.(*rrhttp.ErrorEvent)
 
 		if _, ok := e.Error.(roadrunner.JobError); ok {
-			logrus.Info(utils.Sprintf(
-				"%s <white+hb>%s</reset> %s",
-				statusColor(500),
+			logrus.Info(
+                                "%v %s %s",
+				500,
 				e.Request.Method,
-				uri(e.Request),
-			))
+				e.Request.URI,
+			)
 		} else {
-			logrus.Info(utils.Sprintf(
-				"%s <white+hb>%s</reset> %s <red>%s</reset>",
-				statusColor(500),
+			logrus.Info(
+				"%v %s %s %s",
+				500,
 				e.Request.Method,
-				uri(e.Request),
+				e.Request.URI,
 				e.Error,
-			))
+			)
 		}
 	}
 }
