@@ -10,6 +10,7 @@ func main() {
 	rr.Container.Register(http.ID, &http.Service{})
 	rr.Container.Register(static.ID, &static.Service{})
 
+        // add event listener to http server
         svc, _ := Container.Get(http.ID)
 	svc.(*http.Service).AddListener(myListener)
 
