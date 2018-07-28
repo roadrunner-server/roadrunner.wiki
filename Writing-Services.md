@@ -1,7 +1,40 @@
+RoadRunner uses a service bus to organize its internal services and their dependencies. This approach is similar to the PHP Container implementation. You can create your own services, event listeners, middlewares, etc.
 
-Writing Services:
---------
-RoadRunner uses a service bus to organize its internal services and their dependencies, this approach is similar to the PHP Container implementation. You can create your own services, event listeners, middlewares, etc.
+To define your service create a struct with public `Init` method with return values (`bool`, `error`):
+
+```golang
+type Service struct{
+}
+
+func (s *Service) Init (ok bool, err error)(
+   return true, nil
+)
+```
+
+Return `false` as your first argument in order to disable the service.
+
+### Configuration
+
+### Dependecies
+
+### Serving
+
+### RPC Methods
+
+
+
+
+
+
+
+
+
+
+
+//--------------------------------------------- WIP
+
+
+
 
 RoadRunner will not start as a service without a proper config section at the moment. To do this, simply add the following section section to your `.rr.yaml` file.
 
