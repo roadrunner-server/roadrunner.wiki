@@ -104,6 +104,8 @@ func(s *Service) Init(r *rpc.Service) (ok bool, err error) {
 Where `rpcService` is:
 
 ```golang
+package custom
+
 type rpcService {
 }
 
