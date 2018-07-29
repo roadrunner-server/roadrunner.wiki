@@ -1,4 +1,4 @@
-RoadRunner uses a service bus to organize its internal services and their dependencies. This approach is similar to the PHP Container implementation. You can create your own services, event listeners, middlewares, etc.
+RoadRunner uses a service bus to organize its internal services and their dependencies. This approach is similar to the PHP Container implementation with automatic method injection. You can create your own services, event listeners, middlewares, etc.
 
 To define your service create a struct with public `Init` method with return values (`bool`, `error`):
 
