@@ -1,4 +1,4 @@
-You connect to RoadRunner server inside your PHP workers using shared RPC bus. In order to do that you have to create and an instance of `RPC` class configured to work with the address specified in `.rr` file.
+You can connect to RoadRunner server from your PHP workers using shared RPC bus. In order to do that you have to create and an instance of `RPC` class configured to work with the address specified in `.rr` file.
 
 ```yaml
 # rpc bus allows php application and external clients to talk to rr services.
