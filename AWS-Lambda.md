@@ -52,11 +52,6 @@ import (
 
 var srv *roadrunner.Server
 
-func ping(ctx context.Context, input string) (string, error) {
-	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
-
-	return string(res.String()), err
-}
 
 func init() {
 	os.Setenv("PATH", os.Getenv("PATH")+":"+os.Getenv("LAMBDA_TASK_ROOT"))
@@ -72,6 +67,12 @@ func init() {
 				DestroyTimeout:  time.Second,
 			},
 		})
+}
+
+func ping(ctx context.Context, input string) (string, error) {
+	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
+
+	return string(res.String()), err
 }
 
 func main() {
