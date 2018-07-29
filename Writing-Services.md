@@ -18,7 +18,7 @@ Return `false` as your first argument in order to disable the service.
 You can register your service by creating a custom version of `main.go` file and [building it](Building-Server).
 
 ### Dependencies
-You can access other RoadRunner services by requesting dependencies your `Init` method:
+You can access other RoadRunner services by requesting dependencies in your `Init` method:
 
 ```golang
 package custom
