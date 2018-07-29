@@ -22,4 +22,4 @@ Table of Contents
 * As Library
    * [Event Listeners](Event-Listeners)
    * [Standalone Usage](Standalone-usage)
-   * [AWS Lambda](https://github.com/spiral/roadrunner/wiki/AWS-Lambda)
+   * [AWS Lambda](AWS-Lambda)
