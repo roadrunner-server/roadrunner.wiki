@@ -1,7 +1,7 @@
 There are multiple tips and suggestions which must be acknowledged while running RoadRuner in production.
 
 - database connections and any pipe/socket is the potential point of failure. Close all the connections after each iteration.
-- consider calling gc_collect_cycles after each execution if you want to keep memory low.
+- consider calling gc_collect_cycles after each execution if you want to keep the memory low.
 - watch memory leaks - you have to be more picky about what components you use. Workers will be restarted in case of memory leak but it should not be hard to completely avoid this issue by properly designing your application.
 - watch the state pollution (i.e. globals or user data cache in memory), again, with PSR7 it is much easier to avoid.
 - make sure that you are not using RR to serve too many static files (prefer using it for APIs). RR can handle it without any problem but it is always better to use nginx at top of it (in proxy mode) since it has been optimized for such tasks.
