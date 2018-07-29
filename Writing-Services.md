@@ -60,8 +60,6 @@ func(c *Config) Hydrate(cfg service.Config) error {
 }
 ```
 
-> Make sure to implement `Hydrate` method to enable config dependency.
-
 Add new section to `.rr` file under name of your service:
 
 ```yaml
