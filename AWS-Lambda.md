@@ -98,4 +98,4 @@ You can now upload and invoke your handler using simple string event.
 There are multiple notes you have to acknowledge.
 
 - start with 1 worker per lambda function in order to control your memory usage.
-- make sure to include `os.Setenv("PATH", os.Getenv("PATH")+":"+os.Getenv("LAMBDA_TASK_ROOT"))` and `os.Setenv("LD_LIBRARY_PATH", "./lib:/lib64:/usr/lib64")` to properly resolve location of PHP binary and it's depencies.
+- make sure to include env variables listed in the code to properly resolve the location of PHP binary and it's dependencies.
