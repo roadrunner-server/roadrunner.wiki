@@ -5,6 +5,8 @@ To define your service create a struct with public `Init` method with return val
 ```golang
 package custom
 
+const ID = "custom"
+
 type Service struct{
 }
 
