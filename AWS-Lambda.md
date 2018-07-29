@@ -9,7 +9,7 @@ Prior to the function deployment, you must compile or download PHP binary files 
 Place your binaries in a `bin/` folder of your project.
 
 ### PHP Worker
-PHP worker does not require any specific configuration to run inside Lambda function, we can use default snippet to test the integration:
+PHP worker does not require any specific configuration to run inside Lambda function. We can use default snippet with internal counter to demonstrate how workers are being reused:
 
 ```php
 <?php
@@ -25,9 +25,11 @@ require 'vendor/autoload.php';
 $relay = new Spiral\Goridge\StreamRelay(STDIN, STDOUT);
 $rr = new RoadRunner\Worker($relay);
 
+$count = 0;
 while ($body = $rr->receive($context)) {
     try {
-        $rr->send((string)$body, (string)$context);
+        $count ++;
+        $rr->send((string)$body . ":" . $count, (string)$context);
     } catch (\Throwable $e) {
         $rr->error((string)$e);
     }
