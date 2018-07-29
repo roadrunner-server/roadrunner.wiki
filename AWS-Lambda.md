@@ -4,7 +4,7 @@ It is possible to run RoadRunner as AWS Lambda function.
 Prior to the function deployment, you must compile or download PHP binary files to run your application. There are multiple projects available for such goal:
 
 - https://github.com/araines/serverless-php
-- https://github.com/stechstudio/php-lambda (including pre-build version of PHP binaries)
+- https://github.com/stechstudio/php-lambda (includes pre-build versions of PHP binaries)
 
 You can place your binaries in a `bin/` folder of your project.
 
