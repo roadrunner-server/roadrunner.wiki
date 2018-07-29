@@ -65,7 +65,7 @@ func init() {
 			Relay:   "pipes",
 			Pool: &roadrunner.Config{
 				NumWorkers:      1,
-				MaxJobs:         500,
+				MaxJobs:         100,
 				AllocateTimeout: time.Second,
 				DestroyTimeout:  time.Second,
 			},
