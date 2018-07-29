@@ -40,7 +40,7 @@ func(s *Service) Init(r *rpc.Service, rr *rrttp.Service) (ok bool, err error) {
 
 
 ### Configuration
-In most of the cases your services would require a set of configuration values. RoadRunner can automatically populates and validate your configuration structures:
+In most of the cases your services would require a set of configuration values. RoadRunner can automatically populate and validate your configuration structure using `Hydrate` method:
 
 ```golang
 package custom
