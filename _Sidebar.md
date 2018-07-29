@@ -21,3 +21,4 @@
 ### As Library
 - [**Event Listeners**](Event-Listeners)
 - [**Standalone Usage**](Standalone-usage)
+- [AWS Lambda](AWS-Lambda)
