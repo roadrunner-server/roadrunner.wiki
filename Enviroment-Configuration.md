@@ -1,4 +1,4 @@
-All RoadRunner workers will inherit system configuration available for parent server process. In addition, you can customize the set of env variables to be passed to your workers using `env` part of `.rr` configuration file.
+All RoadRunner workers will inherit system configuration available for parent server process. In addition, you can customize the set of env variables to be passed to your workers using part `env` of `.rr` configuration file.
 
 ```yaml
 env:
