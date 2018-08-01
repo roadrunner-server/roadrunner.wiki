@@ -22,8 +22,7 @@ use Spiral\RoadRunner;
 ini_set('display_errors', 'stderr');
 require 'vendor/autoload.php';
 
-$relay = new Spiral\Goridge\StreamRelay(STDIN, STDOUT);
-$rr = new RoadRunner\Worker($relay);
+$rr = new RoadRunner\Worker(new Spiral\Goridge\StreamRelay(STDIN, STDOUT));
 
 $count = 0;
 while ($body = $rr->receive($context)) {
