@@ -25,39 +25,17 @@ Such worker will expect communication with parent RoadRunner server over standar
 ```yaml
 # http service configuration.
 http:
-  # set to false to disable http server.
   enable:     true
-
-  # http host to listen.
   address:    0.0.0.0:8080
-
-  # max POST request size, including file uploads in MB.
   maxRequest: 200
-
-  # file upload configuration.
   uploads:
-    # list of file extensions which are forbidden for uploading.
     forbid: [".php", ".exe", ".bat"]
 
-  # http worker pool configuration.
   workers:
-    # php worker command.
     command:  "php psr-worker.php"
-
-    # connection method (pipes, tcp://:9000, unix://socket.unix).
-    relay:    "pipes"
-
-    # worker pool configuration.
     pool:
-      # number of workers to be serving.
       numWorkers: 4
-
-      # maximum jobs per worker, 0 - unlimited.
       maxJobs:  0
-
-      # for how long pool should attempt to allocate free worker (request timeout).
       allocateTimeout: 60
-
-      # amount of time given to worker to gracefully destruct itself.
       destroyTimeout:  30
 ```
