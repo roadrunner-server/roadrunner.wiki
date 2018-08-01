@@ -31,3 +31,15 @@ We have to register this service after `http` in the `main.go` file in order to 
 rr.Container.Register(http.ID, &http.Service{})
 rr.Container.Register(custom.ID, &custom.Service{})
 ```
+
+### PSR Attributes
+You can safely pass values to `ServerRequestInterface->getAttributes()` using `attributes` package:
+
+```golang
+func (s *Service) middleware(f http.HandlerFunc) http.HandlerFunc {
+	return func(w http.ResponseWriter, r *http.Request) {
+            attributes.Set(r, "Key", "value")
+	    f(w, r)
+	}
+}
+```
