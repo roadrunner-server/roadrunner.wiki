@@ -30,3 +30,4 @@ func main() {
 	rr.Execute()
 }
 ```
+> You must remove default `env` component.
