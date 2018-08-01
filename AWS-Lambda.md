@@ -68,7 +68,8 @@ func init() {
 				AllocateTimeout: time.Second,
 				DestroyTimeout:  time.Second,
 			},
-		})
+		}
+            )
 }
 
 func ping(ctx context.Context, input string) (string, error) {
