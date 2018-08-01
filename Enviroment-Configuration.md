@@ -20,7 +20,7 @@ type Provider interface {
 func main() {
 	rr.Logger.Formatter = &logrus.TextFormatter{ForceColors: true}
 
-        // get env vards via consul
+        // get env vars via consul
 	rr.Container.Register(sd.ID, consul.NewService())
 
 	rr.Container.Register(rpc.ID, &rpc.Service{})
