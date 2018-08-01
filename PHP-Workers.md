@@ -5,8 +5,8 @@ Simpliest enterpoint with PSR-7 server API might looks like:
 ```php
 ini_set('display_errors', 'stderr');
 
-$relay = new Spiral\Goridge\StreamRelay(STDIN, STDOUT);
-$psr7 = new Spiral\RoadRunner\PSR7Client(new Spiral\RoadRunner\Worker($relay));
+$worker = new Spiral\RoadRunner\Worker(new Spiral\Goridge\StreamRelay(STDIN, STDOUT));
+$psr7 = new Spiral\RoadRunner\PSR7Client($worker);
 
 while ($req = $psr7->acceptRequest()) {
     try {
