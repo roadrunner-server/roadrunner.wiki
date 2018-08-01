@@ -32,7 +32,7 @@ rr.Container.Register(http.ID, &http.Service{})
 rr.Container.Register(custom.ID, &custom.Service{})
 ```
 
-### PSR Attributes
+### PSR7 Attributes
 You can safely pass values to `ServerRequestInterface->getAttributes()` using `attributes` package:
 
 ```golang
