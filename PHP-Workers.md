@@ -1,6 +1,6 @@
 In order to run your PHP application you must create worker enterpoint and configure RoadRunner to use it.
 
-Simpliest enterpoint for PSR-7 server might looks like:
+Simpliest enterpoint with PSR-7 server API might looks like:
 
 ```php
 ini_set('display_errors', 'stderr');
