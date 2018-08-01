@@ -6,7 +6,7 @@ Prior to the function deployment, you must compile or download PHP binary files 
 - https://github.com/araines/serverless-php
 - https://github.com/stechstudio/php-lambda (includes pre-built versions of PHP binaries)
 
-Place your binaries in a `bin/` folder of your project.
+Place PHP binaries in a `bin/` folder of your project.
 
 ### PHP Worker
 PHP worker does not require any specific configuration to run inside Lambda function. We can use default snippet with internal counter to demonstrate how workers are being reused:
