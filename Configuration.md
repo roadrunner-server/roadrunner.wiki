@@ -68,8 +68,6 @@ static:
 Reduced version:
 
 ```yaml
-
-```yaml
 rpc:
   enable: true
   listen: tcp://127.0.0.1:6001
