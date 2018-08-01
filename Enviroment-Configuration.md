@@ -5,7 +5,7 @@ env:
    key: value
 ```
 
-> All keys will be automatically uppercased.
+> All keys will be automatically uppercased!
 
 Internally, RoadRunner services receive configuration using env.Provider interface dependency. This allows you to create your own method to deliver env variables to workers:
 
