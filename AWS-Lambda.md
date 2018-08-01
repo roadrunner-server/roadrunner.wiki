@@ -68,7 +68,7 @@ func init() {
 				AllocateTimeout: time.Second,
 				DestroyTimeout:  time.Second,
 			},
-		}
+		},
             )
 }
 
