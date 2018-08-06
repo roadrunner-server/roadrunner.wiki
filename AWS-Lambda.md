@@ -71,12 +71,6 @@ func init() {
             )
 }
 
-func handle(ctx context.Context, input string) (string, error) {
-	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
-
-	return string(res.String()), err
-}
-
 func main() {
 	if err := srv.Start(); err != nil {
 		panic(err)
@@ -84,6 +78,12 @@ func main() {
 	defer srv.Stop()
 
 	lambda.Start(handle)
+}
+
+func handle(ctx context.Context, input string) (string, error) {
+	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
+
+	return string(res.String()), err
 }
 ```
 
