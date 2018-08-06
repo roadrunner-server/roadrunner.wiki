@@ -83,7 +83,7 @@ func main() {
 func handle(ctx context.Context, input string) (string, error) {
 	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
 
-	return string(res.String()), err
+	return res.String(), err
 }
 ```
 
