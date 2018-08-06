@@ -53,7 +53,6 @@ import (
 
 var srv *roadrunner.Server
 
-
 func init() {
 	os.Setenv("PATH", os.Getenv("PATH")+":"+os.Getenv("LAMBDA_TASK_ROOT"))
 	os.Setenv("LD_LIBRARY_PATH", "./lib:/lib64:/usr/lib64")
