@@ -71,7 +71,7 @@ func init() {
             )
 }
 
-func ping(ctx context.Context, input string) (string, error) {
+func handle(ctx context.Context, input string) (string, error) {
 	res, err := srv.Exec(&roadrunner.Payload{Body: []byte(input)})
 
 	return string(res.String()), err
@@ -83,7 +83,7 @@ func main() {
 	}
 	defer srv.Stop()
 
-	lambda.Start(ping)
+	lambda.Start(handle)
 }
 ```
 
