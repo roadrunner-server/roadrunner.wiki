@@ -3,7 +3,15 @@ In order to run your PHP application you must create worker enterpoint and confi
 Simpliest enterpoint with PSR-7 server API might looks like:
 
 ```php
+<?php
+/**
+ * @var Goridge\RelayInterface $relay
+ */
+use Spiral\Goridge;
+use Spiral\RoadRunner;
+
 ini_set('display_errors', 'stderr');
+require 'vendor/autoload.php';
 
 $worker = new Spiral\RoadRunner\Worker(new Spiral\Goridge\StreamRelay(STDIN, STDOUT));
 $psr7 = new Spiral\RoadRunner\PSR7Client($worker);
