@@ -13,8 +13,8 @@ use Spiral\RoadRunner;
 ini_set('display_errors', 'stderr');
 require 'vendor/autoload.php';
 
-$worker = new Spiral\RoadRunner\Worker(new Spiral\Goridge\StreamRelay(STDIN, STDOUT));
-$psr7 = new Spiral\RoadRunner\PSR7Client($worker);
+$worker = new RoadRunner\Worker(new Goridge\StreamRelay(STDIN, STDOUT));
+$psr7 = new RoadRunner\PSR7Client($worker);
 
 while ($req = $psr7->acceptRequest()) {
     try {
