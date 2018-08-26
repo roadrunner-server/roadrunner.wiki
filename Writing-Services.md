@@ -12,7 +12,7 @@ type Service struct{
 
 func(s *Service) Init() (ok bool, err error) {
    return true, nil
-)
+}
 ```
 
 Return `false` as your first argument in order to disable the service.
