@@ -35,7 +35,7 @@ type Service struct{
 
 func(s *Service) Init(r *rpc.Service, rr *rrttp.Service) (ok bool, err error) {
    return true, nil
-)
+}
 ```
 
 > Make sure to request dependency as pointer.
@@ -75,7 +75,7 @@ You can now request your config as simple dependency for your service:
 func(s *Service) Init(r *rpc.Service, cfg *Config) (ok bool, err error) {
    fmt.Println(cfg.Key)
    return true, nil
-)
+}
 ```
 
 ### Serving
@@ -84,11 +84,11 @@ Create `Serve` and `Stop` method in your structure to let RoadRunner start and s
 ```golang
 func(s *Service) Serve() error { 
    return s.serveSomething()
-)
+}
 
 func(s *Service) Stop() { 
    s.stopServing()
-)
+}
 ```
 
 ### RPC Methods
@@ -98,7 +98,7 @@ You can expose set of RPC methods for your PHP workers by registering `net/rpc` 
 func(s *Service) Init(r *rpc.Service) (ok bool, err error) {
    r.Register("custom", &rpcService{})
    return true, nil
-)
+}
 ```
 
 Where `rpcService` is:
