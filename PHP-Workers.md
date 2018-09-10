@@ -51,3 +51,5 @@ http:
       allocateTimeout: 60
       destroyTimeout:  30
 ```
+
+You can start the application now by downloading the RR binary file and running `rr serve`
