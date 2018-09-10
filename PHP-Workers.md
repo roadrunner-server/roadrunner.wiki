@@ -1,5 +1,9 @@
 In order to run your PHP application you must create worker enterpoint and configure RoadRunner to use it.
 
+```bash
+composer require spiral/roadrunner
+```
+
 Simpliest enterpoint with PSR-7 server API might looks like:
 
 ```php
