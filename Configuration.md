@@ -17,9 +17,6 @@ env:
 
 # http service configuration.
 http:
-  # set to false to disable http server.
-  enable:     true
-
   # http host to listen.
   address:    0.0.0.0:8080
 
@@ -65,31 +62,14 @@ static:
   forbid: [".php", ".htaccess"]
 ```
 
-Reduced version:
+Minimal version version:
 
 ```yaml
-rpc:
-  enable: true
-  listen: tcp://127.0.0.1:6001
-
-env:
-  app: myapp
-
 http:
-  enable:     true
   address:    :8080
   maxRequest: 200
-  uploads:
-    forbid: [".php", ".exe", ".bat"]
   workers:
-    command:  "php psr-worker.php"
+    command: "php psr-worker.php"
     pool:
       numWorkers: 4
-      allocateTimeout: 60
-      destroyTimeout:  30
-
-static:
-  enable:  false
-  dir:   "public"
-  forbid: [".php", ".htaccess"]
 ```
