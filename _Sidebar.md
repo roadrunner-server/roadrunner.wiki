@@ -6,6 +6,7 @@
 
 ### Using RoadRunner
 * [**Environment Configuration**](Enviroment-Configuration)
+* [**HTTPS and HTTP/2**](HTTPS-and-HTTP2)
 * [**PHP Workers**](PHP-Workers)
 * [**Server Commands**](Server-Commands)
 * [**RPC Integration**](RPC-Integration)
