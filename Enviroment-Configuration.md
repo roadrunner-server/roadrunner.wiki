@@ -33,7 +33,7 @@ func main() {
 ```
 > You must remove default `env` component.
 
-## Default ENV values
+### Default ENV values
 RoadRunner provide set of ENV values to help PHP process to identify how to properly communicate with server.
 
 Key     | Description
