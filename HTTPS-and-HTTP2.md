@@ -1,4 +1,4 @@
-You can enable HTTPS and HTTP2 support for adding `ssl` section into `http` config.
+You can enable HTTPS and HTTP2 support by adding `ssl` section into `http` config.
 
 ```yaml
 http:
