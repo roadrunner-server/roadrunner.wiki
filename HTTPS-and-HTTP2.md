@@ -31,5 +31,5 @@ $response->withAddedHeader('http2-push', '/test.js');
 
 You can push multiple resources at one. Note that the resources path must correlate with your application public directory.
 
-> Please note, HTTP2 push only works under HTTPS.
+> Please note, HTTP2 push only works under HTTPS with `static` service enabled.
 
