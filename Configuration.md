@@ -80,7 +80,6 @@ Minimal version version:
 ```yaml
 http:
   address:    :8080
-  maxRequest: 200
   workers:
     command: "php psr-worker.php"
     pool:
