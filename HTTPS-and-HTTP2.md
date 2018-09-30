@@ -19,10 +19,10 @@ http:
     key:      server.key
 ```
 
-## Redirecting HTTP to HTTPS
+### Redirecting HTTP to HTTPS
 You can enable automatic redirecting from `http://` to `https://` by setting `redirect` value to true (disabled by default).
 
-## HTTP/2 Push Resources
+### HTTP/2 Push Resources
 RoadRunner support (HTTP/2 push)[https://en.wikipedia.org/wiki/HTTP/2_Server_Push] using virtual header provided by PHP response.
 
 ```php
