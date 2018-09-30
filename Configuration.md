@@ -3,22 +3,38 @@ Each of RoadRunner service requires proper configuration. By default, such confi
 Sample configuration:
 
 ```yaml
+# defines environment variables for all underlying php processes
+env:
+  key: value
+
 # rpc bus allows php application and external clients to talk to rr services.
 rpc:
   # enable rpc server
   enable: true
 
   # rpc connection DSN. Supported TCP and Unix sockets.
-  listen: tcp://127.0.0.1:6001
-
-# defines environment variables for all underlying php processes
-env:
-  key: value
+  listen:     tcp://127.0.0.1:6001
 
 # http service configuration.
 http:
+  # set to false to disable http server.
+  enable:    true
+
   # http host to listen.
-  address:    0.0.0.0:8080
+  address:   0.0.0.0:8080
+
+  ssl:
+    # custom https port (default 443)
+    port:     443
+
+    # force redirect to https connection
+    redirect: true
+
+    # ssl cert
+    cert:     server.crt
+
+    # ssl private key
+    key:      server.key
 
   # max POST request size, including file uploads in MB.
   maxRequest: 200
@@ -31,9 +47,9 @@ http:
   # http worker pool configuration.
   workers:
     # php worker command.
-    command:  "php psr-worker.php"
+    command:  "php psr-worker.php pipes"
 
-    # connection method (pipes, tcp://:9000, unix://socket.unix).
+    # connection method (pipes, tcp://:9000, unix://socket.unix). default "pipes"
     relay:    "pipes"
 
     # worker pool configuration.
@@ -44,21 +60,18 @@ http:
       # maximum jobs per worker, 0 - unlimited.
       maxJobs:  0
 
-      # for how long pool should attempt to allocate free worker (request timeout).
+      # for how long worker is allowed to be bootstrapped.
       allocateTimeout: 60
 
       # amount of time given to worker to gracefully destruct itself.
-      destroyTimeout:  30
+      destroyTimeout:  60
 
-# static file serving.
+# static file serving. remove this section to disable static file serving.
 static:
-  # serve http static files
-  enable:  true
-
   # root directory for static file (http would not serve .php and .htaccess files).
   dir:   "public"
 
-  # list of extensions to forbid for serving.
+  # list of extensions for forbid for serving.
   forbid: [".php", ".htaccess"]
 ```
 
