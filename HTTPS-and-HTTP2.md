@@ -6,11 +6,11 @@ http:
   address:   0.0.0.0:8080
 
   ssl:
-    # custom https port (default 443)
-    port:     443
-
     # force redirect to https connection
     redirect: true
+
+    # custom https port (default 443)
+    port:     443
 
     # ssl cert
     cert:     server.crt
