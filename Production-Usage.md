@@ -1,4 +1,4 @@
-There are multiple tips and suggestions which must be acknowledged while running RoadRuner in production.
+There are multiple tips and suggestions which must be acknowledged while running RoadRuner on production.
 
 - database connections and any pipe/socket is the potential point of failure. Close all the connections after each iteration
 - make sure to close all descriptors (especially in case of fatal exceptions)
