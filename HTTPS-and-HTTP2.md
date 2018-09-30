@@ -20,16 +20,16 @@ http:
 ```
 
 ### Redirecting HTTP to HTTPS
-You can enable automatic redirecting from `http://` to `https://` by setting `redirect` value to true (disabled by default).
+To enable automatic redirect from `http://` to `https://` set `redirect` option to `true` (disabled by default).
 
 ### HTTP/2 Push Resources
-RoadRunner support (HTTP/2 push)[https://en.wikipedia.org/wiki/HTTP/2_Server_Push] using virtual header provided by PHP response.
+RoadRunner support (HTTP/2 push)[https://en.wikipedia.org/wiki/HTTP/2_Server_Push] via virtual headers provided by PHP response.
 
 ```php
-$response->withAddedHeader('http2-push', '/test.js');
+return $response->withAddedHeader('http2-push', '/test.js');
 ```
 
-You can push multiple resources at once. Note that the resources path must be related to public application directory and must include / at the beginning.
+Note that the resources path must be related to the public application directory and must include `/` at the beginning.
 
 > Please note, HTTP2 push only works under HTTPS with `static` service enabled.
 
