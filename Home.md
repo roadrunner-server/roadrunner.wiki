@@ -7,6 +7,8 @@ Table of Contents
    * [Installation](Installation)
    * [Configuration](Configuration)
    * [License](License)
+* Integrations
+   * [Symfony Framework](Symfony-Framework)
 * Using RoadRunner
    * [Environment Configuration](Enviroment-Configuration)
    * [HTTPS and HTTP/2](HTTPS-and-HTTP2)
@@ -20,8 +22,6 @@ Table of Contents
    * [Building Server](Building-Server)
    * [Writing Services](Writing-Services)
    * [HTTP Middlewares](Middlewares)
-* Integrations
-   * [Symfony Framework](Symfony-Framework)
 * As Library
    * [Event Listeners](Event-Listeners)
    * [Standalone Usage](Standalone-usage)
