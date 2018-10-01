@@ -19,7 +19,7 @@
 * [**Writing Services**](Writing-Services)
 * [**HTTP Middlewares**](Middlewares)
 
-### Integration with Frameworks
+### Integrations
 * [**Symfony Framework**](Symfony-Framework)
 
 ### As Library
