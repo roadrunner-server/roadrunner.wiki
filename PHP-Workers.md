@@ -35,21 +35,12 @@ while ($req = $psr7->acceptRequest()) {
 Such worker will expect communication with parent RoadRunner server over standard pipes, update `.rr` config to enable it:
 
 ```yaml
-# http service configuration.
 http:
-  enable:     true
   address:    0.0.0.0:8080
-  maxRequest: 200
-  uploads:
-    forbid: [".php", ".exe", ".bat"]
-
   workers:
     command:  "php psr-worker.php"
     pool:
       numWorkers: 4
-      maxJobs:  0
-      allocateTimeout: 60
-      destroyTimeout:  30
 ```
 
 You can start the application now by downloading the RR binary file and running `rr serve`
