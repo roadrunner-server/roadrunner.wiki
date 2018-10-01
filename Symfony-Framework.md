@@ -79,5 +79,4 @@ http:
 
 static:
   dir:   "test-sf/public"
-  forbid: [".php", ".htaccess"]
 ```
