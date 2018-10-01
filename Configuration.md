@@ -9,7 +9,7 @@ env:
 
 # rpc bus allows php application and external clients to talk to rr services.
 rpc:
-  # enable rpc server
+  # enable rpc server (enabled by default)
   enable: true
 
   # rpc connection DSN. Supported TCP and Unix sockets.
