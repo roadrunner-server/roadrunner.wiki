@@ -1,11 +1,12 @@
 A worker to serve apps based on the default Symfony skeleton:
 
+```bash
+composer req spiral/roadrunner symfony/psr-http-message-bridge
+```
+
+worker.php:
 ```php
 <?php
-// worker.php
-// Install the following mandatory packages:
-// composer req spiral/roadrunner symfony/psr-http-message-bridge
-
 ini_set('display_errors', 'stderr');
 
 use App\Kernel;
@@ -23,7 +24,9 @@ require 'vendor/autoload.php';
 // The check is to ensure we don't use .env in production
 if (!isset($_SERVER['APP_ENV']) && !isset($_ENV['APP_ENV'])) {
     if (!class_exists(Dotenv::class)) {
-        throw new \RuntimeException('APP_ENV environment variable is not defined. You need to define environment variables for configuration or add "symfony/dotenv" as a Composer dependency to load variables from a .env file.');
+        throw new \RuntimeException(
+    'APP_ENV environment variable is not defined. You need to define environment variables for configuration or add "symfony/dotenv" as a Composer dependency to load variables from a .env file.'
+);
     }
     (new Dotenv())->load(__DIR__.'/.env');
 }
