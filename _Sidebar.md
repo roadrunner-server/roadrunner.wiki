@@ -14,13 +14,13 @@
 * [**Error Handling**](Debug-And-Error-Handling)
 * [**Production Usage**](Production-Usage)
 
+### Integrations
+* [**Symfony Framework**](Symfony-Framework)
+
 ### Server Customization
 * [**Building Server**](Building-Server)
 * [**Writing Services**](Writing-Services)
 * [**HTTP Middlewares**](Middlewares)
-
-### Integrations
-* [**Symfony Framework**](Symfony-Framework)
 
 ### As Library
 - [**Event Listeners**](Event-Listeners)
