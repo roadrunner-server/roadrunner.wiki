@@ -20,6 +20,8 @@ Table of Contents
    * [Building Server](Building-Server)
    * [Writing Services](Writing-Services)
    * [HTTP Middlewares](Middlewares)
+* Frameworks Integration
+   * [Symfony Framework](Symfony-Framework)
 * As Library
    * [Event Listeners](Event-Listeners)
    * [Standalone Usage](Standalone-usage)
