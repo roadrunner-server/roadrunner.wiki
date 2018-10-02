@@ -11,7 +11,7 @@ $ rr serve -v
 You can also run RR in debug mode to view all incoming requests.
 
 ```
-$ rr serve -d -v
+$ rr serve -v -d
 ```
 
 You can force RR service to reload its http workers.
