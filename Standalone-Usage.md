@@ -1,4 +1,4 @@
-You can use RoadRunner library as the component, without bringing the whole application into your projects.
+You can use RoadRunner library as the component, without bringing the whole application into your project.
 
 In order to create PHP worker pool on Golang:
 
