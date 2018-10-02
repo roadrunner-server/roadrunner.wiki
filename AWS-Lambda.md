@@ -1,4 +1,4 @@
-RoadRunner can run as AWS Lambda function.
+RoadRunner can run PHP as AWS Lambda function.
 
 ### Installation
 Prior to the function deployment, you must compile or download PHP binary files to run your application. There are multiple projects available for such goal:
