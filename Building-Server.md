@@ -3,13 +3,10 @@ RoadRunner use service bus model, this allows you to tweak and extend applicatio
 You can achieve that by simply copying `main.go` file in the root of your project.
 
 ```golang
-
 package main
 
 import (
-	// colorful logging
 	"github.com/sirupsen/logrus"
-	
 	rr "github.com/spiral/roadrunner/cmd/rr/cmd"
 
 	// services (plugins)
@@ -18,18 +15,17 @@ import (
 	"github.com/spiral/roadrunner/service/rpc"
 	"github.com/spiral/roadrunner/service/static"
 
-	// additional command handlers
+	// additional commands and debug handlers
 	_ "github.com/spiral/roadrunner/cmd/rr/http"
 )
 
 func main() {
-	rr.Logger.Formatter = &logrus.TextFormatter{ForceColors: true}
-
-	rr.Container.Register(env.ID, env.NewService(map[string]string{"rr": "custom-build"}))
-
+	rr.Container.Register(env.ID, &env.Service{})
 	rr.Container.Register(rpc.ID, &rpc.Service{})
 	rr.Container.Register(http.ID, &http.Service{})
 	rr.Container.Register(static.ID, &static.Service{})
+
+	rr.Logger.Formatter = &logrus.TextFormatter{ForceColors: true}
 
 	// you can register additional commands using cmd.CLI
 	rr.Execute()
