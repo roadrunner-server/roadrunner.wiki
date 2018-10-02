@@ -2,7 +2,7 @@ There are multiple tips and suggestions which must be acknowledged while running
 
 - database connections and any pipe/socket is the potential point of failure. Close all the connections after each iteration
 - make sure to close all descriptors (especially in case of fatal exceptions)
-- [optional] consider calling gc_collect_cycles after each execution if you want to keep the memory low (this will slow down your application a bit)
+- [optional] consider calling `gc_collect_cycles` after each execution if you want to keep the memory low (this will slow down your application a bit)
 - watch memory leaks - you have to be more picky about what components you use. Workers will be restarted in case of memory leak but it should not be hard to completely avoid this issue by properly designing your application
 - watch the state pollution (i.e. globals or user data cache in memory) 
 - streaming content from PHP is not supported yet, so avoid sending large files to the output (until the next version is released), again, it should not be a problem for the APIs
