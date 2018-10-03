@@ -58,7 +58,7 @@ type Config struct {
 }
 
 func(c *Config) Hydrate(cfg service.Config) error {
-	return cfg.Unmarshal(&c.Values)
+	return cfg.Unmarshal(&c)
 }
 ```
 
