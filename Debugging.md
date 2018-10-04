@@ -6,7 +6,7 @@ Note, if you run multiple PHP processes you have to extend the maximum number of
 
 > Do not forget to configure `xdebug.remote_enable=1` in php.ini and `xdebug.remote_autostart=1` if xDebug does not start automatically.
 
-## Alternative Debug methods
+## Alternative methods
 RoadRunner forward all the output from STDERR to user console when running with `-d` flag. This allows you to use standard `error_log` function to debug your application.
 
 Since RoadRunner run as server application you can use functionality similar to Symfony VarDump Server out of the box. Any dump package which provides the ability to forward data to STDERR would work.
