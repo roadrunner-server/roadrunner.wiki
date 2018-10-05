@@ -48,7 +48,7 @@ You can start the application now by downloading the RR binary file and running 
 ## Alternative Communication Methods
 PHP Workers would utilize standard pipes STDOUT and STDERR to exchange data frames with RR server, echoing any data to this channels will break the communication (i.e. no unbuffered `echo` or `headers`).
 
-If your application must write to STDOUT use alternative communication method over TCP or Unix sockets:
+If your application must write to STDOUT use alternative communication method over TCP:
 
 ```yaml
 http:
