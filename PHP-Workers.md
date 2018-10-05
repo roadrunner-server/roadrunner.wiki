@@ -64,7 +64,7 @@ http:
 $worker = new RoadRunner\Worker(new Goridge\SocketRelay("localhost", 7000));
 ```
 
-For Unix sockets:
+Unix sockets:
 
 ```yaml
 http:
