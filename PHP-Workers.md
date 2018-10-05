@@ -44,3 +44,38 @@ http:
 ```
 
 You can start the application now by downloading the RR binary file and running `rr serve`
+
+## Alternative Communication Methods
+PHP Workers would utilize standard pipes STDOUT and STDERR to exchange data frames with RR server, echoing any data to this channels will break communication (i.e. no unbuffered `echo` or `headers`).
+
+If your application must write to STDOUT use alternative communication method over TCP or Unix sockets:
+
+```yaml
+http:
+  address:    0.0.0.0:8080
+  workers:
+    command:  "php psr-worker.php"
+    relay:    "tcp://localhost:7000"
+    pool:
+      numWorkers: 4
+```
+
+```php
+$worker = new RoadRunner\Worker(new Goridge\SocketRelay("localhost", 7000));
+```
+
+For Unix sockets:
+
+```yaml
+http:
+  address:    0.0.0.0:8080
+  workers:
+    command:  "php psr-worker.php"
+    relay:    "unix://rr.sock"
+    pool:
+      numWorkers: 4
+```
+
+```php
+$worker = new RoadRunner\Worker(new Goridge\SocketRelay("rr.sock", null, Goridge\SockerRelay::SOCK_UNIX ));
+```
