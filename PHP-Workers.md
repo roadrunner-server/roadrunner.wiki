@@ -61,7 +61,9 @@ http:
 ```
 
 ```php
-$worker = new RoadRunner\Worker(new Goridge\SocketRelay("localhost", 7000));
+$worker = new RoadRunner\Worker(
+    new Goridge\SocketRelay("localhost", 7000)
+);
 ```
 
 Unix sockets:
@@ -77,5 +79,7 @@ http:
 ```
 
 ```php
-$worker = new RoadRunner\Worker(new Goridge\SocketRelay("rr.sock", null, Goridge\SockerRelay::SOCK_UNIX ));
+$worker = new RoadRunner\Worker(
+    new Goridge\SocketRelay("rr.sock", null, Goridge\SockerRelay::SOCK_UNIX)
+);
 ```
