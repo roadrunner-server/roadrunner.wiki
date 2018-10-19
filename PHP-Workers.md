@@ -32,7 +32,7 @@ while ($req = $psr7->acceptRequest()) {
 }
 ```
 
-Such worker will expect communication with parent RoadRunner server over standard pipes, update `.rr` config to enable it:
+Such worker will expect communication with parent RoadRunner server over standard pipes, create`.rr.yaml` config to enable it:
 
 ```yaml
 http:
