@@ -43,6 +43,22 @@ http:
       numWorkers: 4
 ```
 
+If you don't like `yaml` try `.rr.json`:
+
+```json
+{
+  "http": {
+    "address": "0.0.0.0:8080",
+    "workers": {
+      "command": "path-to-php/php psr-worker.php",
+      "pool": {
+        "numWorkers": 4
+      }
+    }
+  }
+}
+```
+
 You can start the application now by downloading the RR binary file and running `rr serve -v -d`
 
 ## Alternative Communication Methods
