@@ -1,7 +1,3 @@
-
-Working with RoadRunner service:
---------
-
 RoadRunner application can be started by calling simple command from the root of your PHP application.
 
 ```
