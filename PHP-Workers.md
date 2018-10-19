@@ -43,7 +43,7 @@ http:
       numWorkers: 4
 ```
 
-You can start the application now by downloading the RR binary file and running `rr serve`
+You can start the application now by downloading the RR binary file and running `rr serve -v -d`
 
 ## Alternative Communication Methods
 PHP Workers would utilize standard pipes STDOUT and STDERR to exchange data frames with RR server, echoing any data to this channels will break the communication (i.e. no unbuffered `echo` or `headers`).
