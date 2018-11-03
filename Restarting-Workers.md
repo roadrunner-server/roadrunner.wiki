@@ -1,4 +1,4 @@
-RoadRunner provides multiple ways to safely restart worker(s) on demand. Both approaches would not cause server downtime.
+RoadRunner provides multiple ways to safely restart worker(s) on demand. Both approaches should not cause server downtime.
 
 ## Stop Command
 You are able to send `stop` command from worker to parent server to force process destruction. In this scenario, job/request will be automatically forwarded to the next worker.
