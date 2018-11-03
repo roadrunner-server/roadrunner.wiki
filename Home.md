@@ -14,6 +14,7 @@ Table of Contents
    * [Debugging](Debugging)
    * [Server Commands](Server-Commands)
    * [RPC Integration](RPC-Integration)
+   * [Restarting Workers](Restarting-Workers)
    * [IDE integration](IDE-Integration)
    * [Error Handling](Debug-And-Error-Handling)
    * [Production Usage](Production-Usage)
