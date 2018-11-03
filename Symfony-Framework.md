@@ -67,7 +67,7 @@ while ($req = $psr7->acceptRequest()) {
 }
 ```
 
-Corresponding `.rr` config.
+Corresponding `.rr.yaml` config.
 
 ```yaml
 http:
