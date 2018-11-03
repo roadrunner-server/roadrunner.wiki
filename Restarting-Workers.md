@@ -1,9 +1,9 @@
 RoadRunner provides multiple ways to restart worker(s) on demand.
 
 ## Stop Command
-You are able to send `stop` command from worker to parent server to force process destruction. In this scenario job/request will be automatically forwarded to next worker:
+You are able to send `stop` command from worker to parent server to force process destruction. In this scenario, job/request will be automatically forwarded to the next worker.
 
-We can demonstrate 
+We can demonstrate it by implementing `maxJobs` control on PHP end:
 
 ```php
 <?php
