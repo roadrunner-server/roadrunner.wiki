@@ -99,3 +99,22 @@ $worker = new RoadRunner\Worker(
     new Goridge\SocketRelay("rr.sock", null, Goridge\SockerRelay::SOCK_UNIX)
 );
 ```
+
+## Troubleshooting
+In some cases RR would not be able to handle errors produced by PHP worker (PHP is missing, script is dead and etc).
+
+```
+rr serve -v -d
+DEBU[0003] [rpc]: started
+DEBU[0003] [http]: started
+ERRO[0003] [http]: unable to connect to worker: unexpected response, header is missing: exit status 1
+DEBU[0003] [rpc]: stopped
+```
+
+You can troubleshoot it by invoking `command` set in `.rr` file manually:
+
+```
+$ php psr-worker.php
+```
+
+The worker should not cause any error until any input provided and must fail with invalid input signature after the first input character.
