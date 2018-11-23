@@ -1,3 +1,5 @@
+Reference: https://github.com/spiral/roadrunner/issues/42
+
 A worker to serve apps based on the default Symfony skeleton:
 
 ```bash
