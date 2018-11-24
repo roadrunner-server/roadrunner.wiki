@@ -1,4 +1,4 @@
-In order to run your PHP application you must create worker enterpoint and configure RoadRunner to use it. First install required package using Composer.
+In order to run your PHP application you must create worker enterpoint and configure RoadRunner to use it. First install required package using [Composer](https://getcomposer.org/).
 
 ```bash
 composer require spiral/roadrunner
