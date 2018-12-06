@@ -118,3 +118,6 @@ $ php psr-worker.php
 ```
 
 The worker should not cause any error until any input provided and must fail with invalid input signature after the first input character.
+
+## Other Type of Workers
+Different roadrunner implementations might define their own worker APIs, examples: [AWS Lambda](https://github.com/spiral/roadrunner/wiki/AWS-Lambda), [GRPC](https://github.com/spiral/php-grpc).
