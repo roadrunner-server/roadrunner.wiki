@@ -43,7 +43,7 @@ Corresponding `.rr.yaml` config.
 http:
   address: 0.0.0.0:8080
   workers:
-    command: "php test-sf/worker.php"
+    command: "php test-laravel/worker.php"
     pool:
       numWorkers: 4
 
