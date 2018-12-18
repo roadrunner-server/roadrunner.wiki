@@ -19,6 +19,7 @@ Table of Contents
    * [Error Handling](Debug-And-Error-Handling)
    * [Production Usage](Production-Usage)
 * Integrations
+   * [Laravel Framework](Laravel-Framework)
    * [Symfony Framework](Symfony-Framework)
 * Server Customization
    * [Building Server](Building-Server)
