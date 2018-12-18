@@ -17,6 +17,7 @@
 * [**Production Usage**](Production-Usage)
 
 ### Integrations
+* [**Laravel Framework**](Laravel-Framework)
 * [**Symfony Framework**](Symfony-Framework)
 
 ### Server Customization
