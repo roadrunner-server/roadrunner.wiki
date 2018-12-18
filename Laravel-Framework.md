@@ -48,5 +48,5 @@ http:
       numWorkers: 4
 
 static:
-  dir:   "test-sf/public"
+  dir:   "test-laravel/public"
 ```
