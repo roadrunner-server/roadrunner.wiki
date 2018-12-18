@@ -1,6 +1,6 @@
 Reference: https://github.com/spiral/roadrunner/issues/60
 
-A worker to serve apps based on the default Symfony skeleton:
+A worker to serve apps based on the default Laravel skeleton:
 
 ```bash
 composer req spiral/roadrunner symfony/psr-http-message-bridge
