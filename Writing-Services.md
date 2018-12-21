@@ -27,13 +27,13 @@ package custom
 
 import (
     "github.com/spiral/roadrunner/service/rpc"
-    rrttp "github.com/spiral/roadrunner/service/http"
+    rrhttp "github.com/spiral/roadrunner/service/http"
 )
 
 type Service struct{
 }
 
-func(s *Service) Init(r *rpc.Service, rr *rrttp.Service) (ok bool, err error) {
+func(s *Service) Init(r *rpc.Service, rr *rrhttp.Service) (ok bool, err error) {
    return true, nil
 }
 ```
@@ -42,7 +42,7 @@ func(s *Service) Init(r *rpc.Service, rr *rrttp.Service) (ok bool, err error) {
 
 
 ### Configuration
-In most of the cases your services would require a set of configuration values. RoadRunner can automatically populate and validate your configuration structure using `Hydrate` method:
+In most of the cases, your services would require a set of configuration values. RoadRunner can automatically populate and validate your configuration structure using `Hydrate` method:
 
 ```golang
 package custom
