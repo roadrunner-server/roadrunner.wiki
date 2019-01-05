@@ -72,7 +72,7 @@ static:
   forbid: [".php", ".htaccess"]
 ```
 
-Minimal version version:
+Minimal version:
 
 ```yaml
 http:
