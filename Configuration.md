@@ -82,3 +82,10 @@ http:
     pool:
       numWorkers: 4
 ```
+
+## Console flags
+You can overwrite any of the config values using `-o` flag:
+
+```
+rr serve -v -d -o http.address=:80 -o http.workers.pool.numWorkers=1
+```
