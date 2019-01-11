@@ -34,6 +34,8 @@ By default, quick builds will use only `http`, `static` services (default). You 
 }
 ```
 
+> Make sure to place `register` directives in proper order.
+
 You can specify version of complied application using first argument and build config using second:
 
 ```
