@@ -5,6 +5,7 @@ Table of Contents
 * Introduction
    * [About RoadRunner](About-RoadRunner)
    * [Installation](Installation)
+   * [Quick Build](Quick-Builds)
    * [Configuration](Configuration)
    * [License](License)
 * Using RoadRunner
