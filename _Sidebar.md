@@ -1,7 +1,7 @@
 ### Introduction
 - [**About RoadRunner**](About-RoadRunner)
 - [**Installation**](Installation)
-- [**Quick Build**](Quick-Builds)
+- [**Quick Builds**](Quick-Builds)
 - [**Configuration**](Configuration)
 - [**License**](License)
 
