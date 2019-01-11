@@ -9,7 +9,7 @@ $ vendor/bin/rr-build
 RoadRunner binary file will appear in your working directory.
 
 ## Customizations
-By default, quick builds will use only `http`, `static` services. You can create your own builds by placing `.build.json` file in the root of your project. For example to compile RoadRunner with GRPC support use:
+By default, quick builds will use only `http`, `static` services (default). You can create your own builds by placing `.build.json` file in the root of your project. For example to compile RoadRunner with GRPC support use:
 
 ```json
 {
