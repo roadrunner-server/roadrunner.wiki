@@ -37,5 +37,5 @@ By default, quick builds will use only `http`, `static` services. You can create
 You can specify version of complied application using first argument and build config using second:
 
 ```
-$ vendor/rr/rr-build with-grpc ./.build.json
+$ vendor/rr/rr-build with-grpc .build.json
 ```
