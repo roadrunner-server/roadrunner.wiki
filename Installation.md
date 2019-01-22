@@ -5,6 +5,12 @@ OSX, Linux, FreeBSD, and Windows. Instructions for using these binaries are on t
 #### Building RoadRunner
 RoadRunner can be compiled on Linux, OSX, Windows and other 64 bit environments as the only requirement is Go 1.10.
 
+To get all needed dependencies:
+
+```
+$ go mod download
+```
+
 To build:
 
 ```
@@ -16,8 +22,6 @@ To test:
 ```
 $ make test
 ```
-
-> You can load dependencies using `vgo` or by simply running `go get ./...`.
 
 ## Quick Builds
 You can also build your own version of RoadRunner locally (via Docker) using [the following tutorial](Quick-Builds).
