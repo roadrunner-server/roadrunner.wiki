@@ -3,7 +3,7 @@ The easiest way to get the latest RoadRunner version is to use one of the pre-bu
 OSX, Linux, FreeBSD, and Windows. Instructions for using these binaries are on the GitHub [releases page](https://github.com/spiral/roadrunner/releases).
 
 #### Building RoadRunner
-RoadRunner can be compiled on Linux, OSX, Windows and other 64 bit environments as the only requirement is Go 1.10.
+RoadRunner can be compiled on Linux, OSX, Windows and other 64 bit environments as the only requirement is Go 1.11.
 
 To get all needed dependencies:
 
