@@ -1,3 +1,8 @@
+The solution in a form plug-an-play installation is available here: https://github.com/spiral/roadrunner/issues/96\
+Thank you to @Alex-Bond
+
+## Manual Setup
+
 Reference: https://github.com/spiral/roadrunner/issues/60
 
 A worker to serve apps based on the default Laravel skeleton:
