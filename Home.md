@@ -12,6 +12,7 @@ Table of Contents
    * [Environment Configuration](Enviroment-Configuration)
    * [HTTPS and HTTP/2](HTTPS-and-HTTP2)
    * [PHP Workers](PHP-Workers)
+   * [Caveats](Caveats)
    * [Debugging](Debugging)
    * [Server Commands](Server-Commands)
    * [RPC Integration](RPC-Integration)
