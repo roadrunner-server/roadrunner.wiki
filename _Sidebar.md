@@ -21,8 +21,8 @@
 ### Integrations
 * [Laravel Framework](https://github.com/spiral/roadrunner/wiki/Laravel-Framework)
 * [Slim Framework](https://github.com/spiral/roadrunner/issues/62)
-* [Symfony Framework](https://github.com/spiral/roadrunner/wiki/Symfony-Framework) ([linked issue](https://github.com/spiral/roadrunner/issues/18))
-* [Yii2/3 Framework](https://github.com/spiral/roadrunner/issues/78) (in progress)
+* [Symfony Framework](https://github.com/spiral/roadrunner/wiki/Symfony-Framework)
+* [Yii2/3 Framework](https://github.com/spiral/roadrunner/issues/78)
 * [CakePHP](https://github.com/CakeDC/cakephp-roadrunner)
 * [Other Examples](https://github.com/spiral/roadrunner/wiki/Other-Examples) 
 
