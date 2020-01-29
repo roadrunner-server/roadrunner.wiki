@@ -1,1 +1,1 @@
-The documentation has been moved to https://roadrunner.dev/docs/integrations-symfony
+The documentation has been moved to https://roadrunner.dev/docs/integration-symfony
